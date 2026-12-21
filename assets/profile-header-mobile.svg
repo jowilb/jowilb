@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="252" viewBox="0 0 520 252" role="img" aria-labelledby="title desc">
+  <title id="title">Jonathan Wilbert Gunawan</title><desc id="desc">Software engineering and cybersecurity. Animated orbital radar.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d16"/><stop offset="1" stop-color="#11182a"/></linearGradient>
+    <linearGradient id="name" x2="1" y2="0"><stop stop-color="#e7fff8"/><stop offset=".5" stop-color="#75f9dc"/><stop offset="1" stop-color="#67a9ff"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#24bfae" stop-opacity=".2"/><stop offset="1" stop-color="#0d1324" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sweep"><stop stop-color="#6dffd4" stop-opacity=".45"/><stop offset="1" stop-color="#6dffd4" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .scan{transform-origin:420px 128px;animation:rotate 8s linear infinite}
+    .blink{animation:blink 1.6s steps(2,end) infinite}
+    @keyframes rotate{to{transform:rotate(360deg)}}
+    @keyframes blink{50%{opacity:.22}}
+    @media(prefers-reduced-motion:reduce){.scan,.blink{animation:none}}
+  </style>
+  <rect x="1" y="1" width="518" height="250" rx="15" fill="url(#bg)" stroke="#35445b"/>
+  <circle cx="420" cy="128" r="136" fill="url(#aura)"/>
+  <path d="M1 36H519" stroke="#26334a"/>
+  <g font-family="Consolas, Monaco, monospace" font-size="11"><circle cx="17" cy="18" r="3.5" fill="#6dffd4"/><text x="28" y="22" fill="#879bb4">~/profiles/jowilb</text><text x="503" y="22" text-anchor="end" fill="#879bb4">GITHUB PROFILE</text></g>
+  <g transform="translate(420 128)" fill="none" stroke="#34576c" stroke-width="1">
+    <circle r="79" stroke-dasharray="2 6"/><circle r="65"/><circle r="45"/><path d="M-79 0H79M0-79V79"/>
+  </g>
+  <path class="scan" d="M420 128L420 63A65 65 0 0 1 476 161Z" fill="url(#sweep)" opacity=".8"/>
+  <g transform="translate(420 128)" fill="#183344" stroke="#9df8e5" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M0-30L29-15V17L0 32L-29 17V-15Z"/><path d="M0-30V1M-29-15L0 1L29-15M0 1V32" fill="none" stroke-opacity=".7"/>
+    <path d="M-10-4L-17 1L-10 7M10-4L17 1L10 7M4-8L-4 11" fill="none" stroke="#e4fff4" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="23" y="66" font-size="12" font-weight="700" fill="#6dffd4" letter-spacing="1.1">$ WHOAMI<tspan class="blink" dx="4">_</tspan></text>
+    <text x="21" y="114" font-size="36" font-weight="700" letter-spacing="-1.4" fill="#f4f7ff">Jonathan Wilbert</text>
+    <text x="20" y="170" font-size="58" font-weight="700" letter-spacing="-3" fill="url(#name)">Gunawan</text>
+    <text x="23" y="200" font-size="17" fill="#becce0">Software Engineering &amp; Cybersecurity</text>
+    <text x="23" y="232" font-family="Consolas, Monaco, monospace" font-size="11" fill="#879bb4">@JOWILB  /  INDONESIA</text>
+  </g>
+</svg>

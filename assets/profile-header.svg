@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+  <title id="title">Jonathan Wilbert Gunawan</title>
+  <desc id="desc">Software engineering and cybersecurity. Futuristic console with an animated orbital radar.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d16"/><stop offset="1" stop-color="#11182a"/></linearGradient>
+    <linearGradient id="name" x2="1" y2="0"><stop stop-color="#e7fff8"/><stop offset=".5" stop-color="#75f9dc"/><stop offset="1" stop-color="#67a9ff"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#24bfae" stop-opacity=".2"/><stop offset="1" stop-color="#0d1324" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x2="1" y2="0"><stop stop-color="#54f5ce"/><stop offset="1" stop-color="#538bff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="scan" x2="1" y2="1"><stop stop-color="#6dffd4" stop-opacity=".4"/><stop offset="1" stop-color="#6dffd4" stop-opacity="0"/></linearGradient>
+    <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" stroke="#819ac7" stroke-opacity=".065" fill="none"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1118" height="338" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .orbit{transform-origin:888px 171px;animation:orbit 22s linear infinite}
+    .sweep{transform-origin:888px 171px;animation:orbit 8s linear infinite}
+    .blink{animation:blink 1.6s steps(2,end) infinite}
+    .trace{stroke-dasharray:16 260;animation:trace 4.5s linear infinite}
+    .trace2{animation-delay:-2.2s}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @keyframes blink{50%{opacity:.22}}
+    @keyframes trace{to{stroke-dashoffset:-276}}
+    @media(prefers-reduced-motion:reduce){.orbit,.sweep,.blink,.trace{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="340" fill="url(#bg)"/>
+    <rect x="646" width="474" height="340" fill="url(#mesh)"/>
+    <ellipse cx="887" cy="171" rx="270" ry="238" fill="url(#aura)"/>
+    <path d="M0 51H1120" stroke="#26334a"/>
+    <g font-family="Consolas, Monaco, monospace" font-size="14">
+      <text x="30" y="32" fill="#7c8fae">~/profiles/jowilb</text>
+      <text x="1090" y="32" text-anchor="end" fill="#a4b4cd">GITHUB PROFILE</text>
+      <circle cx="20" cy="27" r="3.5" fill="#6dffd4"/>
+    </g>
+    <g transform="translate(888 171)" fill="none">
+      <circle r="118" stroke="#3c657d" stroke-width="1" opacity=".53" stroke-dasharray="2 8"/>
+      <circle r="98" stroke="#36566b" stroke-width="1"/>
+      <circle r="70" stroke="#36566b" stroke-width="1"/>
+      <circle r="44" stroke="#36566b" stroke-width="1"/>
+      <path d="M-132 0H132M0-118V118" stroke="#36566b" opacity=".65"/>
+      <path d="M-70-70L70 70M70-70L-70 70" stroke="#36566b" stroke-dasharray="3 6" opacity=".55"/>
+    </g>
+    <path class="sweep" d="M888 171L888 73A98 98 0 0 1 973 220Z" fill="url(#scan)" opacity=".8"/>
+    <g class="orbit" fill="none" stroke="#73ffdf" stroke-width="1.2">
+      <ellipse cx="888" cy="171" rx="126" ry="53" transform="rotate(-26 888 171)" opacity=".45"/>
+      <ellipse cx="888" cy="171" rx="126" ry="53" transform="rotate(42 888 171)" opacity=".3"/>
+      <circle cx="1001" cy="116" r="4.5" fill="#75f9dc"/>
+      <circle cx="805" cy="248" r="3" fill="#91aaff"/>
+    </g>
+    <g transform="translate(888 171)" stroke="#9df8e5" fill="#142b39" stroke-width="2.1" stroke-linejoin="round">
+      <path d="M0-44L42-22V25L0 48L-42 25V-22Z" fill-opacity=".8"/>
+      <path d="M0-44V3M-42-22L0 3L42-22M0 3V48" fill="none" stroke-opacity=".7"/>
+      <path d="M-14-5L-24 2L-14 9M14-5L24 2L14 9M5-10L-5 14" fill="none" stroke="#d0fff3" stroke-linecap="round"/>
+    </g>
+    <path d="M667 122H730L764 156M667 238H730L764 204M1010 156L1054 112H1120M1010 204L1054 248H1120" fill="none" stroke="#38556e" stroke-width="1.2"/>
+    <path class="trace" d="M667 122H730L764 156" fill="none" stroke="#64ffdb" stroke-width="2.8" stroke-linecap="round"/>
+    <path class="trace trace2" d="M1010 204L1054 248H1120" fill="none" stroke="#84a4ff" stroke-width="2.8" stroke-linecap="round"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="48" y="90" font-size="15" font-weight="700" fill="#6dffd4" letter-spacing="1.8">$ WHOAMI<tspan class="blink" dx="5">_</tspan></text>
+      <text x="45" y="158" font-size="55" font-weight="700" letter-spacing="-2.4" fill="#f4f7ff">Jonathan Wilbert</text>
+      <text x="45" y="230" font-size="77" font-weight="700" letter-spacing="-4" fill="url(#name)">Gunawan</text>
+      <text x="49" y="269" font-size="23" fill="#becce0">Software Engineering &amp; Cybersecurity</text>
+      <path d="M49 291H490" stroke="url(#line)" stroke-opacity=".6"/>
+      <text x="49" y="315" font-family="Consolas, Monaco, monospace" font-size="13" letter-spacing="1" fill="#879bb4">@JOWILB  /  INDONESIA</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1118" height="338" rx="20" stroke="#35445b" fill="none"/>
+</svg>

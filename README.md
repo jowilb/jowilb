@@ -1,19 +1,106 @@
-# 💫 About Me:
-I am a passionate Web Developer who loves creating user-friendly and efficient web applications. I also have a growing interest in cybersecurity, focusing on building secure websites that perform well while staying safe from threats. I enjoy combining creativity and technical skills to deliver reliable and secure solutions.
-[![trophy](https://github-profile-trophy.vercel.app/?username=jowilb&theme=monokai&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg">
+  <img src="./assets/profile-header.svg" alt="Jonathan Wilbert Gunawan — Software Engineering and Cybersecurity" width="100%">
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jonathan.wilb_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathan-w-gunawan) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/jonathan-w-gunawan"><img src="./assets/link-linkedin.svg" width="136" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/jonathan.wilb_"><img src="./assets/link-instagram.svg" width="136" alt="Instagram"></a>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jowilb&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=jowilb&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jowilb&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="#focus">Focus</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Toolbox</a> &nbsp;·&nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## Focus
 
----
-[![](https://visitcount.itsvg.in/api?id=jowilb&icon=0&color=0)](https://visitcount.itsvg.in)
+<p>
+  <img src="./assets/focus-engineering.svg" width="390" alt="Software engineering — applications, services, systems, automation, architecture and data">
+  <img src="./assets/focus-security.svg" width="390" alt="Cybersecurity — security testing, network security and secure engineering">
+</p>
+
+<details>
+  <summary><strong>Explore my areas of interest</strong></summary>
+
+  - **Software engineering** — application development, automation, system design, services, and data.
+  - **Security testing** — vulnerability assessment, penetration testing, and exploit validation across applications and systems.
+  - **Network security** — traffic analysis, network reconnaissance, and DNS filtering.
+  - **Secure engineering** — defensive coding, secure architecture, and dependency security.
+
+</details>
+
+## Tech stack
+
+I work across technology stacks and adapt to each project’s requirements. The technologies and tools below are a few examples.
+
+<p>
+  <img src="./assets/toolkit-security.svg" width="390" alt="Cybersecurity toolkit — ZAP, Burp Suite, Nmap, Wireshark, Kali Linux, Metasploit, JWT and DNS filtering">
+  <img src="./assets/toolkit-engineering.svg" width="390" alt="Engineering toolkit — selected languages, frameworks, services, databases and system tools">
+</p>
+
+<details>
+  <summary><strong>Explore selected technologies &amp; tools</strong></summary>
+
+  - **Cybersecurity:** ZAP, Burp Suite, Nmap, Wireshark, Kali Linux, Metasploit, JWT, DNS filtering.
+  - **Languages:** TypeScript, JavaScript, Python, PHP, HTML, CSS.
+  - **Applications:** React, Vite, Tailwind CSS, Bootstrap, MUI, React Router, TanStack Query, React Hook Form, Chakra UI, Semantic UI React, Chart.js.
+  - **Services &amp; data:** Express.js, Flask, Laravel, MongoDB, MySQL.
+  - **Systems &amp; tooling:** Linux, Docker, Git, GitHub, GitLab.
+
+</details>
+
+## Selected projects
+
+<p align="center">
+  <a href="https://github.com/jowilb/zaproxy"><img src="./assets/project-zap.svg" width="260" alt="ZAP — fork of the web application security scanner"></a>
+  <a href="https://github.com/jowilb/private-dns-blocklist"><img src="./assets/project-dns.svg" width="260" alt="DNS Blocklist — domain filtering repository"></a>
+  <a href="https://github.com/jowilb/model_somno2"><img src="./assets/project-somno.svg" width="260" alt="Somno — machine learning model for sleep health"></a>
+</p>
+
+<details>
+  <summary><strong>Project details &amp; source code</strong></summary>
+
+  - **ZAP** — fork of the open-source web application security scanner. [Fork](https://github.com/jowilb/zaproxy) · [Toolbar tooltip fix](https://github.com/jowilb/zaproxy/tree/fix/issue-2000-brk-toolbar-title-caps)
+  - **DNS Blocklist** — public repository containing a domain blocklist for DNS filtering. [Repository](https://github.com/jowilb/private-dns-blocklist)
+  - **Somno** — sleep-health machine learning model and companion Python prediction API. [Model](https://github.com/jowilb/model_somno2) · [API](https://github.com/jowilb/model_somno_api)
+
+</details>
+
+[Browse all repositories →](https://github.com/jowilb?tab=repositories)
+
+## GitHub activity
+
+<a href="https://github.com/jowilb#js-contribution-activity"><img src="./assets/contribution-city.svg" alt="Animated 3D city built from public GitHub contribution history" width="100%"></a>
+
+<p>
+  <img src="./assets/activity-summary.svg" width="390" alt="Public contribution overview: active days, active weeks and longest streak">
+  <img src="./assets/activity-rhythm.svg" width="390" alt="Weekly rhythm: active days grouped by weekday">
+</p>
+
+<img src="./assets/contribution-circuit.svg" alt="Animated circuit board generated from GitHub contributions" width="100%">
+
+<details>
+  <summary><strong>More activity visualizations</strong></summary>
+
+  <p>
+    <img src="./assets/contribution-galaxy.svg" width="390" alt="Animated spiral galaxy built from the annual GitHub contribution history">
+    <img src="./assets/contribution-heartbeat.svg" width="390" alt="Animated heartbeat of weekly GitHub contributions">
+  </p>
+
+  <a href="https://github.com/jowilb#js-contribution-activity"><img src="./assets/contribution-map.svg" alt="Map of public GitHub contribution activity over the last year" width="100%"></a>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=jowilb&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,issues&amp;custom_title=Public%20contributions&amp;hide_border=true&amp;disable_animations=true&amp;theme=github_dark&amp;title_color=5eead4&amp;icon_color=5eead4&amp;text_color=c9d1d9&amp;bg_color=0d1117">
+    <img src="https://github-stats-extended.vercel.app/api?username=jowilb&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,issues&amp;custom_title=Public%20contributions&amp;hide_border=true&amp;disable_animations=true&amp;theme=default&amp;title_color=0f766e&amp;icon_color=0f766e&amp;text_color=334155&amp;bg_color=ffffff" alt="GitHub contribution statistics" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=jowilb&amp;layout=compact&amp;langs_count=6&amp;custom_title=Repository%20languages&amp;hide_border=true&amp;disable_animations=true&amp;theme=github_dark&amp;title_color=5eead4&amp;text_color=c9d1d9&amp;bg_color=0d1117">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jowilb&amp;layout=compact&amp;langs_count=6&amp;custom_title=Repository%20languages&amp;hide_border=true&amp;disable_animations=true&amp;theme=default&amp;title_color=0f766e&amp;text_color=334155&amp;bg_color=ffffff" alt="Languages used in public GitHub repositories" height="165">
+  </picture>
+
+</details>
+
+<sub>Activity visuals updated daily using public contribution data. Animated city, galaxy and heartbeat by [GitHub README SVG](https://github.com/jihoo12/github-readme-svg) · Circuit by [Contribution FX](https://github.com/Sur1ive/contribution-fx) · Toolkit icons by [Skill Icons](https://github.com/tandpfun/skill-icons) and [Skills Icons](https://github.com/syvixor/skills-icons).</sub>
