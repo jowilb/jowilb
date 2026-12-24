@@ -33,7 +33,8 @@ def parse_calendar(html):
     parser = ContributionParser()
     parser.feed(html)
     days = sorted(parser.days)
-    if not 360 <= len(days) <= 367 or (days[-1] - days[0]).days != len(days) - 1:
+    # GitHub includes the leading days of the first week.
+    if not 360 <= len(days) <= 53 * 7 or (days[-1] - days[0]).days != len(days) - 1:
         raise ValueError('Expected a complete rolling-year contribution calendar')
     return parser.days
 
