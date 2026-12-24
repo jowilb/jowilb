@@ -23,8 +23,17 @@ jobs:
           persist-credentials: false
       - name: Render public activity cards
         run: python3 scripts/render_contributions.py --html-output "$RUNNER_TEMP/contribution-calendar.html"
+      - uses: actions/checkout@v6
+        with:
+          repository: jihoo12/github-readme-svg
+          ref: 2d83ce7ad5012924e1bae69cd197ebeba93d075c
+          path: .github/readme-svg
+          persist-credentials: false
+      # Upstream still uses Node 20. Update only the runner's temporary copy.
+      - name: Use Node 24 for the SVG renderer
+        run: sed -i 's|actions/setup-python@v5|actions/setup-python@v7|' .github/readme-svg/action.yml
       - name: Render animated 3D contribution city
-        uses: jihoo12/github-readme-svg@2d83ce7ad5012924e1bae69cd197ebeba93d075c
+        uses: ./.github/readme-svg
         with:
           style: contrib-city
           user: ${{ github.repository_owner }}
@@ -32,7 +41,7 @@ jobs:
           contrib-html: ${{ runner.temp }}/contribution-calendar.html
           out: assets/contribution-city.svg
       - name: Render animated contribution heartbeat
-        uses: jihoo12/github-readme-svg@2d83ce7ad5012924e1bae69cd197ebeba93d075c
+        uses: ./.github/readme-svg
         with:
           style: contrib-heartbeat
           user: ${{ github.repository_owner }}
@@ -40,7 +49,7 @@ jobs:
           contrib-html: ${{ runner.temp }}/contribution-calendar.html
           out: assets/contribution-heartbeat.svg
       - name: Render animated contribution galaxy
-        uses: jihoo12/github-readme-svg@2d83ce7ad5012924e1bae69cd197ebeba93d075c
+        uses: ./.github/readme-svg
         with:
           style: contrib-galaxy
           user: ${{ github.repository_owner }}
