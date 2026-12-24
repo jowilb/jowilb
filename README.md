@@ -10,16 +10,17 @@
 
 <p align="center">
   <a href="#focus">Focus</a> &nbsp;·&nbsp;
-  <a href="#tech-stack">Toolbox</a> &nbsp;·&nbsp;
-  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
   <a href="#github-activity">Activity</a>
 </p>
 
 ## Focus
 
-<p>
-  <img src="./assets/focus-engineering.svg" width="390" alt="Software engineering — applications, services, systems, automation, architecture and data">
-  <img src="./assets/focus-security.svg" width="390" alt="Cybersecurity — security testing, network security and secure engineering">
+I'm starting to contribute to open source with small UI fixes. I check whether the behavior is intentional before proposing a change.
+
+<p align="center">
+  <img src="./assets/focus-engineering.svg" width="49%" alt="Software engineering — applications, services, systems, automation, architecture and data">
+  <img src="./assets/focus-security.svg" width="49%" alt="Cybersecurity — security testing, network security and secure engineering">
 </p>
 
 <details>
@@ -27,18 +28,16 @@
 
   - **Software engineering** — application development, automation, system design, services, and data.
   - **Security testing** — vulnerability assessment, penetration testing, and exploit validation across applications and systems.
-  - **Network security** — traffic analysis, network reconnaissance, and DNS filtering.
+  - **Network security** — traffic analysis and DNS filtering.
   - **Secure engineering** — defensive coding, secure architecture, and dependency security.
 
 </details>
 
 ## Tech stack
 
-I work across technology stacks and adapt to each project’s requirements. The technologies and tools below are a few examples.
-
-<p>
-  <img src="./assets/toolkit-security.svg" width="390" alt="Cybersecurity toolkit — ZAP, Burp Suite, Nmap, Wireshark, Kali Linux, Metasploit, JWT and DNS filtering">
-  <img src="./assets/toolkit-engineering.svg" width="390" alt="Engineering toolkit — selected languages, frameworks, services, databases and system tools">
+<p align="center">
+  <img src="./assets/toolkit-security.svg" width="49%" alt="Cybersecurity toolkit — ZAP, Burp Suite, Nmap, Wireshark, Kali Linux, Metasploit, JWT and DNS filtering">
+  <img src="./assets/toolkit-engineering.svg" width="49%" alt="Engineering toolkit — selected languages, frameworks, services, databases and system tools">
 </p>
 
 <details>
@@ -52,32 +51,13 @@ I work across technology stacks and adapt to each project’s requirements. The 
 
 </details>
 
-## Selected projects
-
-<p align="center">
-  <a href="https://github.com/jowilb/zaproxy"><img src="./assets/project-zap.svg" width="260" alt="ZAP — fork of the web application security scanner"></a>
-  <a href="https://github.com/jowilb/private-dns-blocklist"><img src="./assets/project-dns.svg" width="260" alt="DNS Blocklist — domain filtering repository"></a>
-  <a href="https://github.com/jowilb/model_somno2"><img src="./assets/project-somno.svg" width="260" alt="Somno — machine learning model for sleep health"></a>
-</p>
-
-<details>
-  <summary><strong>Project details &amp; source code</strong></summary>
-
-  - **ZAP** — fork of the open-source web application security scanner. [Fork](https://github.com/jowilb/zaproxy) · [Toolbar tooltip fix](https://github.com/jowilb/zaproxy/tree/fix/issue-2000-brk-toolbar-title-caps)
-  - **DNS Blocklist** — public repository containing a domain blocklist for DNS filtering. [Repository](https://github.com/jowilb/private-dns-blocklist)
-  - **Somno** — sleep-health machine learning model and companion Python prediction API. [Model](https://github.com/jowilb/model_somno2) · [API](https://github.com/jowilb/model_somno_api)
-
-</details>
-
-[Browse all repositories →](https://github.com/jowilb?tab=repositories)
-
 ## GitHub activity
 
 <a href="https://github.com/jowilb#js-contribution-activity"><img src="./assets/contribution-city.svg" alt="Animated 3D city built from public GitHub contribution history" width="100%"></a>
 
-<p>
-  <img src="./assets/activity-summary.svg" width="390" alt="Public contribution overview: active days, active weeks and longest streak">
-  <img src="./assets/activity-rhythm.svg" width="390" alt="Weekly rhythm: active days grouped by weekday">
+<p align="center">
+  <img src="./assets/activity-summary.svg" width="49%" alt="Public contribution overview: active days, active weeks and longest streak">
+  <img src="./assets/activity-rhythm.svg" width="49%" alt="Weekly rhythm: active days grouped by weekday">
 </p>
 
 <img src="./assets/contribution-circuit.svg" alt="Animated circuit board generated from GitHub contributions" width="100%">
@@ -85,9 +65,9 @@ I work across technology stacks and adapt to each project’s requirements. The 
 <details>
   <summary><strong>More activity visualizations</strong></summary>
 
-  <p>
-    <img src="./assets/contribution-galaxy.svg" width="390" alt="Animated spiral galaxy built from the annual GitHub contribution history">
-    <img src="./assets/contribution-heartbeat.svg" width="390" alt="Animated heartbeat of weekly GitHub contributions">
+  <p align="center">
+    <img src="./assets/contribution-galaxy.svg" width="49%" alt="Animated spiral galaxy built from the annual GitHub contribution history">
+    <img src="./assets/contribution-heartbeat.svg" width="49%" alt="Animated heartbeat of weekly GitHub contributions">
   </p>
 
   <a href="https://github.com/jowilb#js-contribution-activity"><img src="./assets/contribution-map.svg" alt="Map of public GitHub contribution activity over the last year" width="100%"></a>
