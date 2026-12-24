@@ -40,16 +40,7 @@ I'm starting to contribute to open source with small UI fixes. I check whether t
   <img src="./assets/toolkit-engineering.svg" width="49%" alt="Engineering toolkit — selected languages, frameworks, services, databases and system tools">
 </p>
 
-<details>
-  <summary><strong>Explore selected technologies &amp; tools</strong></summary>
-
-  - **Cybersecurity:** ZAP, Burp Suite, Nmap, Wireshark, Kali Linux, Metasploit, JWT, DNS filtering.
-  - **Languages:** TypeScript, JavaScript, Python, PHP, HTML, CSS.
-  - **Applications:** React, Vite, Tailwind CSS, Bootstrap, MUI, React Router, TanStack Query, React Hook Form, Chakra UI, Semantic UI React, Chart.js.
-  - **Services &amp; data:** Express.js, Flask, Laravel, MongoDB, MySQL.
-  - **Systems &amp; tooling:** Linux, Docker, Git, GitHub, GitLab.
-
-</details>
+These icons show a few of the technologies I use. I choose tools based on what each project needs and learn new ones along the way.
 
 ## GitHub activity
 
