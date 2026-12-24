@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="225" viewBox="0 0 520 225" role="img" aria-labelledby="title desc">
   <title id="title">Weekly rhythm</title>
-  <desc id="desc">Active days by weekday, from 2025-12-21 through 2026-12-22. Mon: 7, Tue: 7, Wed: 6, Thu: 4, Fri: 6, Sat: 5, Sun: 6.</desc>
+  <desc id="desc">Active days by weekday, from 2025-12-21 through 2026-12-24. Mon: 7, Tue: 7, Wed: 6, Thu: 5, Fri: 6, Sat: 5, Sun: 6.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1829"/><stop offset="1" stop-color="#123344"/></linearGradient>
     <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#99f6e4"/><stop offset="1" stop-color="#167d79"/></linearGradient>
@@ -24,8 +24,8 @@
     <rect class="bar" style="--delay:0.10s" x="173" y="98" width="40" height="79" rx="4" fill="url(#bar)"/>
     <text x="193" y="91" text-anchor="middle" font-size="14" fill="#99f6e4">6</text>
     <text x="193" y="198" text-anchor="middle" font-size="12" fill="#b5cbd7">Wed</text>
-    <rect class="bar" style="--delay:0.15s" x="240" y="124" width="40" height="53" rx="4" fill="url(#bar)"/>
-    <text x="260" y="117" text-anchor="middle" font-size="14" fill="#99f6e4">4</text>
+    <rect class="bar" style="--delay:0.15s" x="240" y="111" width="40" height="66" rx="4" fill="url(#bar)"/>
+    <text x="260" y="104" text-anchor="middle" font-size="14" fill="#99f6e4">5</text>
     <text x="260" y="198" text-anchor="middle" font-size="12" fill="#b5cbd7">Thu</text>
     <rect class="bar" style="--delay:0.20s" x="307" y="98" width="40" height="79" rx="4" fill="url(#bar)"/>
     <text x="327" y="91" text-anchor="middle" font-size="14" fill="#99f6e4">6</text>

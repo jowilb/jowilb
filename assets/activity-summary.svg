@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="225" viewBox="0 0 520 225" role="img" aria-labelledby="title desc">
   <title id="title">Contribution overview</title>
-  <desc id="desc">41 active days, 22 active weeks and a longest streak of 4 days. Public activity from 2025-12-21 through 2026-12-22.</desc>
+  <desc id="desc">42 active days, 22 active weeks and a longest streak of 4 days. Public activity from 2025-12-21 through 2026-12-24.</desc>
   <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1829"/><stop offset="1" stop-color="#123344"/></linearGradient></defs>
   <rect x="1" y="1" width="518" height="223" rx="14" fill="url(#bg)" stroke="#275466"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="26" y="36" font-size="21" font-weight="700" fill="#f1f5f9">Contribution overview</text>
     <text x="26" y="59" font-size="13" fill="#9db6c6">Public activity · Rolling year</text>
-    <text x="25" y="146" font-size="70" font-weight="700" fill="#99f6e4">41</text>
+    <text x="25" y="146" font-size="70" font-weight="700" fill="#99f6e4">42</text>
     <text x="28" y="169" font-size="16" fill="#b5cbd7">Active days</text>
     <path d="M244 79V174" stroke="#36566a"/>
     <text x="268" y="113" font-size="30" fill="#e2e8f0" font-weight="700">22</text>
     <text x="340" y="111" font-size="15" fill="#b5cbd7">Active weeks</text>
     <text x="268" y="163" font-size="30" fill="#e2e8f0" font-weight="700">4</text>
     <text x="340" y="161" font-size="15" fill="#b5cbd7">Longest streak (days)</text>
-    <text x="26" y="208" font-size="12" fill="#9db6c6">Dec 21, 2025 – Dec 22, 2026</text>
+    <text x="26" y="208" font-size="12" fill="#9db6c6">Dec 21, 2025 – Dec 24, 2026</text>
   </g>
 </svg>
