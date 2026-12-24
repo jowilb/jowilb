@@ -166,6 +166,30 @@ def render_rhythm(calendar):
     return '\n'.join(elements) + '\n'
 
 
+def render_profile_calendar(calendar):
+    days = sorted(calendar)
+    start = days[0] - timedelta(days=(days[0].weekday() + 1) % 7)
+    stats = activity_statistics(calendar)
+    colors = ('#322426', '#90442d', '#d36136', '#ff9260', '#ffdab6')
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="218" viewBox="0 0 1120 218">',
+        f'<title>Public contributions from {days[0]} to {days[-1]}</title>',
+        '<rect x="1" y="1" width="1118" height="216" rx="18" fill="#141113" stroke="#49312b"/>',
+        '<g font-family="Arial,sans-serif" fill="#fff6f2">',
+        f'<text x="30" y="83" font-size="57" font-weight="700">{stats["active_days"]}</text>',
+        '<text x="30" y="116" font-size="21">Active days</text>',
+        f'<text x="30" y="161" fill="#dcada0" font-size="17">{stats["active_weeks"]} active weeks</text>',
+        '<path d="M206 30V188" stroke="#533830"/>',
+    ]
+    for day in days:
+        week, row = divmod((day - start).days, 7)
+        x = 244 + week * 16
+        if row == 0 and day.day <= 7 and week <= 51:
+            parts.append(f'<text x="{x}" y="40" font-size="15" fill="#e6c6b9">{day:%b}</text>')
+        parts.append(f'<rect x="{x}" y="{58 + row * 17}" width="13" height="14" rx="3" fill="{colors[calendar[day]]}"/>')
+    return ''.join(parts) + '</g></svg>'
+
+
 def main():
     arguments = ArgumentParser(description=__doc__)
     arguments.add_argument('--html-output', type=Path, help='Save the validated public calendar for other renderers.')
@@ -177,6 +201,7 @@ def main():
     calendar = parse_calendar(html)
     if options.html_output:
         options.html_output.write_text(html, encoding='utf-8')
+    OUTPUT.with_name("activity-calendar.svg").write_text(render_profile_calendar(calendar), encoding="utf-8")
     OUTPUT.write_text(render_calendar(calendar), encoding='utf-8')
     OUTPUT.with_name('activity-summary.svg').write_text(render_summary(calendar), encoding='utf-8')
     OUTPUT.with_name('activity-rhythm.svg').write_text(render_rhythm(calendar), encoding='utf-8')

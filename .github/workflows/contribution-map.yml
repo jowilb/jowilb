@@ -40,6 +40,8 @@ jobs:
           palette: ice
           contrib-html: ${{ runner.temp }}/contribution-calendar.html
           out: assets/contribution-city.svg
+      - name: Prepare full-width city without duplicate statistics
+        run: python3 scripts/city_wide.py
       - name: Render animated contribution heartbeat
         uses: ./.github/readme-svg
         with:
@@ -65,6 +67,8 @@ jobs:
         with:
           name: contribution-visuals
           path: |
+            assets/activity-calendar.svg
+            assets/city-wide.svg
             assets/contribution-map.svg
             assets/contribution-circuit.svg
             assets/activity-summary.svg
@@ -89,7 +93,7 @@ jobs:
           path: assets
       - name: Commit updated SVGs
         run: |
-          git add assets/contribution-map.svg assets/contribution-circuit.svg assets/activity-summary.svg assets/activity-rhythm.svg assets/contribution-city.svg assets/contribution-heartbeat.svg assets/contribution-galaxy.svg
+          git add assets/activity-calendar.svg assets/city-wide.svg assets/contribution-map.svg assets/contribution-circuit.svg assets/activity-summary.svg assets/activity-rhythm.svg assets/contribution-city.svg assets/contribution-heartbeat.svg assets/contribution-galaxy.svg
           if git diff --cached --quiet; then
             exit 0
           fi

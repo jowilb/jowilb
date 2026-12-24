@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="204" viewBox="0 0 520 204"><title>Cybersecurity</title><rect x="1" y="1" width="518" height="202" rx="16" fill="#1b1111" stroke="#593128"/><g transform="translate(418 102)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-14" y="-69" width="28" height="138" rx="7" fill="#2b1b16" stroke="#875137" stroke-width="1.6"/>
+<path d="M-83 0H83" stroke="#f7bb8e" stroke-width="2" opacity=".58"/>
+<path d="M-83 -42H-14M-83 42H-14" stroke="#875039" stroke-width="2"/>
+<path d="M-9 -16H9M-9 16H9" stroke="#69412f" stroke-width="1.5"/>
+<path d="M-8 0L-2 6 9 -6" stroke="#ffe3be" stroke-width="3"/>
+<g fill="#eeb185"><circle cx="82" r="3"/><circle cx="45" r="2"/></g><g transform="translate(0 -42)" style="--delay:0s">
+ <g class="stop"><circle r="10" fill="#46231c" stroke="#b5684a"/><path d="M-4 -4L4 4M4 -4L-4 4" stroke="#ffa179" stroke-width="3"/></g>
+ <g class="deny"><rect x="-85" y="-5" width="14" height="10" rx="3" fill="#d98658"/><path d="M-82 0H-79" stroke="#ffcfaa" stroke-width="2"/></g>
+ <g class="impact" stroke="#e3724b" stroke-width="2"><path d="M-22 -6l-8 -8M-22 6l-8 8M-19 0H-33"/></g>
+ </g><g transform="translate(0 42)" style="--delay:1.65s">
+ <g class="stop"><circle r="10" fill="#46231c" stroke="#b5684a"/><path d="M-4 -4L4 4M4 -4L-4 4" stroke="#ffa179" stroke-width="3"/></g>
+ <g class="deny"><rect x="-85" y="-5" width="14" height="10" rx="3" fill="#d98658"/><path d="M-82 0H-79" stroke="#ffcfaa" stroke-width="2"/></g>
+ <g class="impact" stroke="#e3724b" stroke-width="2"><path d="M-22 -6l-8 -8M-22 6l-8 8M-19 0H-33"/></g>
+ </g><g class="allow"><rect x="-85" y="-5" width="14" height="10" rx="3" fill="#ffe4c4"/><path d="M-82 0H-78" stroke="#fffaf0" stroke-width="2"/></g>
+</g><g font-family="Arial,sans-serif"><text x="25" y="96" font-size="28" font-weight="700" fill="#fff5ef">Cybersecurity</text><text x="26" y="133" font-size="18" fill="#e3bbae">Network security · Secure design</text></g><style>
+.deny{transform:translateX(44px)}.allow{transform:translateX(137px)}.impact{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+@keyframes reject{0%{transform:translateX(-9px);opacity:0}8%{opacity:1}34%{transform:translateX(57px);opacity:1}45%{transform:translateX(39px);opacity:0}100%{opacity:0;transform:translateX(39px)}}
+@keyframes pass{0%{transform:translateX(-9px);opacity:0}8%,76%{opacity:1}85%,100%{transform:translateX(168px);opacity:0}}
+@keyframes flash{0%,31%,56%,100%{opacity:0}35%,41%{opacity:1}}
+@keyframes block{0%,30%,62%,100%{opacity:.55}34%,47%{opacity:1;transform:scale(1.16)}}
+.deny{animation:reject 3.3s linear infinite var(--delay)}
+.impact{animation:flash 3.3s linear infinite var(--delay)}
+.stop{animation:block 3.3s ease-in-out infinite var(--delay)}
+.allow{animation:pass 3.3s linear infinite -.8s}
+}@media(prefers-reduced-motion:no-preference){
+@keyframes ember{0%,26%{fill:#d98658}34%,100%{fill:#bf5032}}
+.deny rect{animation:ember 3.3s linear infinite var(--delay)}
+}</style></svg>
