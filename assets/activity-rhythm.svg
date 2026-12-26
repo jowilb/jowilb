@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="225" viewBox="0 0 520 225" role="img" aria-labelledby="title desc">
   <title id="title">Weekly rhythm</title>
-  <desc id="desc">Active days by weekday, from 2025-12-21 through 2026-12-25. Mon: 0, Tue: 0, Wed: 0, Thu: 0, Fri: 0, Sat: 0, Sun: 0.</desc>
+  <desc id="desc">Active days by weekday, from 2025-12-21 through 2026-12-26. Mon: 0, Tue: 0, Wed: 0, Thu: 0, Fri: 0, Sat: 0, Sun: 0.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1829"/><stop offset="1" stop-color="#123344"/></linearGradient>
     <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#99f6e4"/><stop offset="1" stop-color="#167d79"/></linearGradient>
